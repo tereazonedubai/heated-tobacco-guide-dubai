@@ -2,7 +2,7 @@
 
 ## What Is TEREA?
 
-TEREA is a range of heated tobacco sticks designed for use with
+TEREA is a range of [heated tobacco sticks](https://tereazone.ae/iqos-terea/) designed for use with
 compatible IQOS ILUMA devices. These sticks use a different heating
 system from older blade-based IQOS devices.
 

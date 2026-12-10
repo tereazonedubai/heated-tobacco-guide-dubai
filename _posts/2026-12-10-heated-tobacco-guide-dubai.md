@@ -23,6 +23,6 @@ date: 2026-12-10
 </ul>
 
 <h2>Where to shop in Dubai</h2>
-<p>TEREA Zone lists TEREA sticks in every flavor, plus IQOS ILUMA devices, with fast delivery in 1 to 2 hours across Dubai. Browse the full range at <a href="https://tereazone.ae/">tereazone.ae</a>.</p>
+<p>**TEREA Zone Dubai** lists TEREA sticks in every flavor, plus IQOS ILUMA devices, with fast delivery in 1 to 2 hours across Dubai. Browse the full range at <a href="https://tereazone.ae/">tereazone.ae</a>.</p>
 
 <p><em>For adult smokers 18 and older only. Heated tobacco products contain nicotine, which is addictive.</em></p>

@@ -7,7 +7,7 @@ date: 2026-12-10
 <p>Heated tobacco is popular in Dubai, and most buyers start with the same question: what do I need to get going? You need two things. One is an IQOS ILUMA device, and the other is a pack of TEREA sticks made for it.</p>
 
 <h2>How heated tobacco works</h2>
-<p>An IQOS ILUMA device heats a TEREA stick from the inside with an induction blade, so the tobacco is heated instead of burned. There is no flame and no ash. Each stick gives you one session of about six minutes, or fourteen puffs, whichever ends first.</p>
+<p>An IQOS ILUMA device uses induction to heat a metal strip inside the TEREA stick, so the tobacco is heated instead of burned. There is no flame and no ash. Each stick gives you one session of about six minutes, or fourteen puffs, whichever ends first.</p>
 
 <h2>What TEREA sticks are</h2>
 <p>TEREA sticks are made only for ILUMA devices. They come in tobacco-style and flavored options, from bold and roasted to light and fruity. If you are new, pick one pack in a flavor you already like and try it before you stock up.</p>
